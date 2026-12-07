@@ -217,7 +217,7 @@ BUTTONS = [("portfolio", "Portfolio", False), ("resume", "Résumé", True),
 TEXT_PX = {"upper": 8.6, "lower": 7.1, "narrow": 3.6}
 
 
-def text_width(label):
+def text_width(label, bold=False):
     width = 0.0
     for ch in label:
         if ch in "iljI.":
@@ -226,20 +226,20 @@ def text_width(label):
             width += TEXT_PX["upper"]
         else:
             width += TEXT_PX["lower"]
-    return width
+    return width * (1.08 if bold else 1.0)
 
 
 def button_svg(theme, key, label, primary):
     t = THEMES[theme]
-    width, height = round(11 + 15 + 7 + text_width(label) + 13), 34
+    width, height = round(12 + 15 + 7 + text_width(label, primary) + 14), 34
     fill = t["primary_bg"] if primary else "none"
     stroke = t["primary_bg"] if primary else t["border"]
     color = t["primary_text"] if primary else t["subtle"]
     weight = "600" if primary else "500"
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" font-family="{FONT}" role="img" aria-label="{escape(label)}">
 <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="{(height - 1) / 2}" fill="{fill}" stroke="{stroke}"/>
-<g transform="translate(11 9.5) scale(0.625)" fill="none" stroke="{color}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">{ICONS[key]}</g>
-<text x="33" y="21.5" font-size="13" font-weight="{weight}" fill="{color}">{escape(label)}</text>
+<g transform="translate(12 9.5) scale(0.625)" fill="none" stroke="{color}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">{ICONS[key]}</g>
+<text x="34" y="21.5" font-size="13" font-weight="{weight}" fill="{color}">{escape(label)}</text>
 </svg>
 """
 

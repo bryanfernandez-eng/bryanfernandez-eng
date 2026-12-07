@@ -166,3 +166,7 @@ def test_fetch_user_sends_token(monkeypatch):
     monkeypatch.setattr(uc.urllib.request, "urlopen", fake)
     assert uc.fetch_user("x", "secret") == {"ok": True}
     assert seen["auth"] == "bearer secret"
+
+
+def test_bold_labels_get_extra_room():
+    assert uc.text_width("Résumé", bold=True) > uc.text_width("Résumé")

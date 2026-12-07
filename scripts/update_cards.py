@@ -24,9 +24,9 @@ THEMES = {
     },
     "light": {
         "text": "#1f2328", "muted": "#59636e", "subtle": "#1f2328", "panel": "#f6f8fa",
-        "border": "#d1d9e0", "dim": ["#ebedf0", "#ebedf0", "#ebedf0", "#9be9a8"],
+        "border": "#d1d9e0", "dim": ["#ebedf0", "#ebedf0", "#ebedf0", "#cdeed5"],
         "lit": "#2da44e", "greens": ["#1a7f37", "#2da44e", "#4ac26b", "#6fdd8b", "#9be9a8"],
-        "primary_bg": "#b8763d", "primary_text": "#ffffff",
+        "primary_bg": "#a3622a", "primary_text": "#ffffff",
     },
 }
 

@@ -1,73 +1,25 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img align="right" width="46%" src="assets/stats-light.svg" alt="Contribution grid spelling 305, with GitHub stats">
+</picture>
 
-# Bryan Fernandez
-#### Full-Stack Developer & AI/ML Engineer
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg">
+  <img width="48%" src="assets/name-light.svg" alt="Bryan Fernandez, Miami, FL">
+</picture>
 
+M.S. student at **Georgia Tech**. I like building things I genuinely enjoy, and I'm always learning new technologies along the way.
 
+<p>
+  <a href="https://bryanfernandez.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img height="34" src="assets/btn-portfolio-light.svg" alt="Portfolio"></picture></a>
+  <a href="https://bryanfernandez.dev/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-resume-dark.svg"><img height="34" src="assets/btn-resume-light.svg" alt="Résumé"></picture></a>
+  <a href="https://www.linkedin.com/in/bryanafernandez"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img height="34" src="assets/btn-linkedin-light.svg" alt="LinkedIn"></picture></a>
+  <a href="mailto:b305ryan123@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img height="34" src="assets/btn-email-light.svg" alt="Email"></picture></a>
+</p>
 
-</div>
+<br clear="right">
 
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="200em" src="https://github-readme-stats.vercel.app/api?username=bryanfernandez-eng&show_icons=true&theme=react&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&custom_title=GitHub%20Performance"/>
-<img height="200em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bryanfernandez-eng&layout=compact&langs_count=10&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&custom_title=Technology%20Distribution"/>
-
-</div>
-
-<div align="center">
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=bryanfernandez-eng&theme=react&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=FF6B6B&currStreakLabel=C9D1D9)
-
-</div>
-
----
-
-## 📈 Development Activity
-
-<div align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=bryanfernandez-eng&theme=react-dark&hide_border=true&area=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=C9D1D9&custom_title=Annual%20Contribution%20Overview)
-
-![Profile Views](https://komarev.com/ghpvc/?username=bryanfernandez-eng&color=58A6FF&style=for-the-badge&label=Profile+Views)
-
-</div>
-
----
-
-## 🤝 Professional Network & Collaboration
-
-<div align="center">
-
-### Let's Build Something Amazing Together
-
-
-<br>
-
-[![Portfolio](https://img.shields.io/badge/🌐_Professional_Portfolio-Visit_Website-FF5722?style=for-the-badge&logoColor=white)](https://bryan-fernandez.netlify.app/)
-<br><br>
-[![Email](https://img.shields.io/badge/📧_Business_Contact-Send_Email-D14836?style=for-the-badge&logoColor=white)](mailto:b305ryan123@gmail.com)
-<br><br>
-[![LinkedIn](https://img.shields.io/badge/💼_Professional_Network-Connect_on_LinkedIn-0077B5?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/bryanafernandez)
-
-</div>
-
----
-
-## 💭 Developer Insights
-
-<div align="center">
-<br>
-  
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=react)
-
-</div>
-
----
-
-*Last updated: Sept 2025 | Built with ❤️ and lots of ☕*
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <img width="100%" src="assets/languages-light.svg" alt="Most used languages">
+</picture>

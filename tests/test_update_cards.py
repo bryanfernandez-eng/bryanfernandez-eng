@@ -170,3 +170,13 @@ def test_fetch_user_sends_token(monkeypatch):
 
 def test_bold_labels_get_extra_room():
     assert uc.text_width("Résumé", bold=True) > uc.text_width("Résumé")
+
+
+def test_legend_gaps_are_equal_and_fill_the_bar():
+    langs = [("JavaScript", 58.1), ("Python", 24.9), ("CSS", 3.0)]
+    pos = uc.legend_positions(langs, 24, 782)
+    ends = [x + uc.legend_item_width(n, p) for n, p, x in pos]
+    gaps = [pos[i + 1][2] - ends[i] for i in range(len(pos) - 1)]
+    assert abs(gaps[0] - gaps[1]) < 1e-6
+    assert abs(ends[-1] - (24 + 782)) < 1e-6
+    assert uc.legend_positions([("Go", 100.0)], 24, 782) == [("Go", 100.0, 24)]

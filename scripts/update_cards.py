@@ -163,7 +163,7 @@ def kpi_tiles(theme, stats, top):
 
 def stats_svg(theme, stats):
     t = THEMES[theme]
-    width, height = 400, 380
+    width, height = 400, 404
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" font-family="{FONT}" role="img" aria-label="Contribution grid spelling 305. {fmt(stats['contributions'])} contributions, {stats['streak']} day streak, {fmt(stats['pull_requests'])} pull requests, {fmt(stats['stars'])} stars.">
 <style>
 @keyframes lit{{0%,6%{{fill:{t['dim'][0]};transform:scale(1)}}12%{{fill:{t['lit']};transform:scale(1.12)}}16%,82%{{fill:{t['lit']};transform:scale(1)}}92%,100%{{fill:{t['dim'][0]};transform:scale(1)}}}}
@@ -178,6 +178,21 @@ def stats_svg(theme, stats):
 """
 
 
+def legend_item_width(name, pct):
+    return 15 + text_width(f"{name} {pct:g}%")
+
+
+def legend_positions(languages, left, span):
+    """Spread legend items so the gaps between them are equal and the last ends at the bar's end."""
+    widths = [legend_item_width(n, p) for n, p in languages]
+    gap = (span - sum(widths)) / (len(widths) - 1) if len(widths) > 1 else 0
+    out, x = [], left
+    for (name, pct), w in zip(languages, widths):
+        out.append((name, pct, x))
+        x += w + gap
+    return out
+
+
 def languages_svg(theme, languages):
     t = THEMES[theme]
     width, height, bar_w = 830, 116, 782
@@ -187,9 +202,7 @@ def languages_svg(theme, languages):
         w = bar_w * pct / total - (3 if i < len(languages) - 1 else 0)
         parts.append(f'<rect x="{x:.1f}" y="46" width="{max(w, 2):.1f}" height="10" rx="3" fill="{t["greens"][i]}"/>')
         x += w + 3
-    slot = bar_w / max(len(languages), 1)
-    for i, (name, pct) in enumerate(languages):
-        lx = 24 + i * slot
+    for i, (name, pct, lx) in enumerate(legend_positions(languages, 24, bar_w)):
         parts.append(
             f'<circle cx="{lx + 4:.1f}" cy="84" r="4" fill="{t["greens"][i]}"/>'
             f'<text x="{lx + 15:.1f}" y="88.5" font-size="13" fill="{t["subtle"]}">{escape(name)} '

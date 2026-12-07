@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img align="right" width="46%" src="assets/stats-light.svg" alt="Contribution grid spelling 305, with GitHub stats">
+  <img align="right" width="42%" src="assets/stats-light.svg" alt="Contribution grid spelling 305, with GitHub stats">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg">
-  <img width="48%" src="assets/name-light.svg" alt="Bryan Fernandez, Miami, FL">
+  <img width="50%" src="assets/name-light.svg" alt="Bryan Fernandez, Miami, FL">
 </picture>
 
 M.S. student at **Georgia Tech**. I like building things I genuinely enjoy, and I'm always learning new technologies along the way.

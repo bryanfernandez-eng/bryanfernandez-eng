@@ -7,8 +7,8 @@
 <rect x="769.6" y="46" width="20.7" height="10" rx="3" fill="#6fdd8b"/>
 <rect x="793.3" y="46" width="12.7" height="10" rx="3" fill="#9be9a8"/>
 <circle cx="28.0" cy="84" r="4" fill="#1a7f37"/><text x="39.0" y="88.5" font-size="13" fill="#1f2328">JavaScript <tspan fill="#59636e">57.4%</tspan></text>
-<circle cx="184.4" cy="84" r="4" fill="#2da44e"/><text x="195.4" y="88.5" font-size="13" fill="#1f2328">Python <tspan fill="#59636e">25.8%</tspan></text>
-<circle cx="340.8" cy="84" r="4" fill="#4ac26b"/><text x="351.8" y="88.5" font-size="13" fill="#1f2328">TypeScript <tspan fill="#59636e">11.1%</tspan></text>
-<circle cx="497.2" cy="84" r="4" fill="#6fdd8b"/><text x="508.2" y="88.5" font-size="13" fill="#1f2328">CSS <tspan fill="#59636e">3%</tspan></text>
-<circle cx="653.6" cy="84" r="4" fill="#9be9a8"/><text x="664.6" y="88.5" font-size="13" fill="#1f2328">HTML <tspan fill="#59636e">1.6%</tspan></text>
+<circle cx="225.4" cy="84" r="4" fill="#2da44e"/><text x="236.4" y="88.5" font-size="13" fill="#1f2328">Python <tspan fill="#59636e">25.8%</tspan></text>
+<circle cx="396.4" cy="84" r="4" fill="#4ac26b"/><text x="407.4" y="88.5" font-size="13" fill="#1f2328">TypeScript <tspan fill="#59636e">11.1%</tspan></text>
+<circle cx="593.7" cy="84" r="4" fill="#6fdd8b"/><text x="604.7" y="88.5" font-size="13" fill="#1f2328">CSS <tspan fill="#59636e">3%</tspan></text>
+<circle cx="728.6" cy="84" r="4" fill="#9be9a8"/><text x="739.6" y="88.5" font-size="13" fill="#1f2328">HTML <tspan fill="#59636e">1.6%</tspan></text>
 </svg>

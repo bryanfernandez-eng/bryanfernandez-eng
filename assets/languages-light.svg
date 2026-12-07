@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="830" height="116" viewBox="0 0 830 116" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img" aria-label="Most used languages: JavaScript 58.1%, Python 24.9%, TypeScript 11.2%, CSS 3%, HTML 1.6%">
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="116" viewBox="0 0 830 116" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img" aria-label="Most used languages: JavaScript 57.4%, Python 25.8%, TypeScript 11.1%, CSS 3%, HTML 1.6%">
 <rect width="830" height="116" rx="12" fill="#f6f8fa"/>
 <text x="24" y="30" font-size="11" font-weight="600" letter-spacing="2.2" fill="#59636e">MOST USED LANGUAGES</text>
-<rect x="24.0" y="46" width="456.9" height="10" rx="3" fill="#1a7f37"/>
-<rect x="483.9" y="46" width="194.1" height="10" rx="3" fill="#2da44e"/>
-<rect x="680.9" y="46" width="85.6" height="10" rx="3" fill="#4ac26b"/>
+<rect x="24.0" y="46" width="450.9" height="10" rx="3" fill="#1a7f37"/>
+<rect x="477.9" y="46" width="201.0" height="10" rx="3" fill="#2da44e"/>
+<rect x="681.9" y="46" width="84.8" height="10" rx="3" fill="#4ac26b"/>
 <rect x="769.6" y="46" width="20.7" height="10" rx="3" fill="#6fdd8b"/>
 <rect x="793.3" y="46" width="12.7" height="10" rx="3" fill="#9be9a8"/>
-<circle cx="28.0" cy="84" r="4" fill="#1a7f37"/><text x="39.0" y="88.5" font-size="13" fill="#1f2328">JavaScript <tspan fill="#59636e">58.1%</tspan></text>
-<circle cx="184.4" cy="84" r="4" fill="#2da44e"/><text x="195.4" y="88.5" font-size="13" fill="#1f2328">Python <tspan fill="#59636e">24.9%</tspan></text>
-<circle cx="340.8" cy="84" r="4" fill="#4ac26b"/><text x="351.8" y="88.5" font-size="13" fill="#1f2328">TypeScript <tspan fill="#59636e">11.2%</tspan></text>
+<circle cx="28.0" cy="84" r="4" fill="#1a7f37"/><text x="39.0" y="88.5" font-size="13" fill="#1f2328">JavaScript <tspan fill="#59636e">57.4%</tspan></text>
+<circle cx="184.4" cy="84" r="4" fill="#2da44e"/><text x="195.4" y="88.5" font-size="13" fill="#1f2328">Python <tspan fill="#59636e">25.8%</tspan></text>
+<circle cx="340.8" cy="84" r="4" fill="#4ac26b"/><text x="351.8" y="88.5" font-size="13" fill="#1f2328">TypeScript <tspan fill="#59636e">11.1%</tspan></text>
 <circle cx="497.2" cy="84" r="4" fill="#6fdd8b"/><text x="508.2" y="88.5" font-size="13" fill="#1f2328">CSS <tspan fill="#59636e">3%</tspan></text>
 <circle cx="653.6" cy="84" r="4" fill="#9be9a8"/><text x="664.6" y="88.5" font-size="13" fill="#1f2328">HTML <tspan fill="#59636e">1.6%</tspan></text>
 </svg>

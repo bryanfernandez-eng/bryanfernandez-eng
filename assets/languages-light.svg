@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="796" height="112" viewBox="0 0 796 112" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img" aria-label="Most used languages: JavaScript 57.4%, Python 25.8%, TypeScript 11.1%, Other 5.7%">
+<svg xmlns="http://www.w3.org/2000/svg" width="796" height="112" viewBox="0 0 796 112" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img" aria-label="Most used languages: JavaScript 57%, Python 26.3%, TypeScript 11%, Other 5.7%">
 <style>
 @keyframes pop{0%{opacity:0;transform:scale(.4)}70%{opacity:1;transform:scale(1.12)}100%{opacity:1;transform:scale(1)}}
 .c{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .45s ease-out forwards}
@@ -39,15 +39,15 @@
 <rect class="c" x="600" y="30" width="16" height="16" rx="4" fill="#2da44e" style="animation-delay:1.300s"/>
 <rect class="c" x="620" y="30" width="16" height="16" rx="4" fill="#2da44e" style="animation-delay:1.335s"/>
 <rect class="c" x="640" y="30" width="16" height="16" rx="4" fill="#2da44e" style="animation-delay:1.370s"/>
-<rect class="c" x="660" y="30" width="16" height="16" rx="4" fill="#8ddb9f" style="animation-delay:1.405s"/>
+<rect class="c" x="660" y="30" width="16" height="16" rx="4" fill="#2da44e" style="animation-delay:1.405s"/>
 <rect class="c" x="680" y="30" width="16" height="16" rx="4" fill="#8ddb9f" style="animation-delay:1.440s"/>
 <rect class="c" x="700" y="30" width="16" height="16" rx="4" fill="#8ddb9f" style="animation-delay:1.475s"/>
 <rect class="c" x="720" y="30" width="16" height="16" rx="4" fill="#8ddb9f" style="animation-delay:1.510s"/>
 <rect class="c" x="740" y="30" width="16" height="16" rx="4" fill="#8ddb9f" style="animation-delay:1.545s"/>
 <rect class="c" x="760" y="30" width="16" height="16" rx="4" fill="#d0d7de" style="animation-delay:1.580s"/>
 <rect class="c" x="780" y="30" width="16" height="16" rx="4" fill="#d0d7de" style="animation-delay:1.615s"/>
-<text x="0.0" y="86" font-size="22" font-weight="700" fill="#1f2328">57.4%</text><rect x="0.0" y="96" width="9" height="9" rx="2.5" fill="#116329"/><text x="15.0" y="104.5" font-size="10.5" font-weight="600" letter-spacing="1.7" fill="#59636e">JAVASCRIPT</text>
-<text x="199.0" y="86" font-size="22" font-weight="700" fill="#1f2328">25.8%</text><rect x="199.0" y="96" width="9" height="9" rx="2.5" fill="#2da44e"/><text x="214.0" y="104.5" font-size="10.5" font-weight="600" letter-spacing="1.7" fill="#59636e">PYTHON</text>
-<text x="398.0" y="86" font-size="22" font-weight="700" fill="#1f2328">11.1%</text><rect x="398.0" y="96" width="9" height="9" rx="2.5" fill="#8ddb9f"/><text x="413.0" y="104.5" font-size="10.5" font-weight="600" letter-spacing="1.7" fill="#59636e">TYPESCRIPT</text>
+<text x="0.0" y="86" font-size="22" font-weight="700" fill="#1f2328">57%</text><rect x="0.0" y="96" width="9" height="9" rx="2.5" fill="#116329"/><text x="15.0" y="104.5" font-size="10.5" font-weight="600" letter-spacing="1.7" fill="#59636e">JAVASCRIPT</text>
+<text x="199.0" y="86" font-size="22" font-weight="700" fill="#1f2328">26.3%</text><rect x="199.0" y="96" width="9" height="9" rx="2.5" fill="#2da44e"/><text x="214.0" y="104.5" font-size="10.5" font-weight="600" letter-spacing="1.7" fill="#59636e">PYTHON</text>
+<text x="398.0" y="86" font-size="22" font-weight="700" fill="#1f2328">11%</text><rect x="398.0" y="96" width="9" height="9" rx="2.5" fill="#8ddb9f"/><text x="413.0" y="104.5" font-size="10.5" font-weight="600" letter-spacing="1.7" fill="#59636e">TYPESCRIPT</text>
 <text x="597.0" y="86" font-size="22" font-weight="700" fill="#1f2328">5.7%</text><rect x="597.0" y="96" width="9" height="9" rx="2.5" fill="#d0d7de"/><text x="612.0" y="104.5" font-size="10.5" font-weight="600" letter-spacing="1.7" fill="#59636e">OTHER</text>
 </svg>

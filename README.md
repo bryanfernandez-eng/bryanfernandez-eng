@@ -20,6 +20,11 @@ M.S. student at **Georgia Tech**. I like building things I genuinely enjoy, and 
 <br clear="right">
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg">
+  <img width="100%" src="assets/skyline-light.svg" alt="Miami skyline with palm trees and a car driving by">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
   <img width="100%" src="assets/languages-light.svg" alt="Most used languages">
 </picture>

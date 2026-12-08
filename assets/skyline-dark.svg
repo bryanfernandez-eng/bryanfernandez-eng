@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="96" viewBox="0 0 880 96" role="img" aria-label="Miami skyline with palm trees">
+<style>
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes win{0%,100%{opacity:.15}50%{opacity:.9}}
+.d{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 3.2s cubic-bezier(.45,.05,.35,1) .2s forwards}
+.d2{animation-delay:1.4s;animation-duration:2s}
+.win{opacity:.15;animation:win 5s ease-in-out infinite}
+@keyframes drive{from{transform:translateX(-80px)}to{transform:translateX(960px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-.6px)}}
+.car{animation:drive 12s linear 2.6s infinite backwards}
+.body{animation:bob .45s ease-in-out infinite}
+.spokes{transform-box:fill-box;transform-origin:center;animation:spin .5s linear infinite}
+@media (prefers-reduced-motion:reduce){.d{animation:none;stroke-dashoffset:0}.win{animation:none;opacity:.6}.car{animation:none;transform:translateX(770px)}.body,.spokes{animation:none}}
+</style>
+<defs><linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".1" stop-color="#fff"/><stop offset=".9" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="m"><rect width="880" height="96" fill="url(#fade)"/></mask></defs>
+<g mask="url(#m)" fill="none" stroke="#39d353" stroke-opacity="0.42" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<path class="d" pathLength="1" d="M0 74H250V44H272V74V38H281V30H301V38H306V74V38H328V74V16H343.0V2H347.0V16H358V74V24H396V74V20H403V14H407V8H417V14H421V20H424V74V36Q443.0 20 458 36V74V36H482V74V28H491V20H509V28H514V74V40H540V74V42L576 32V74V46H598V74H880"/>
+<path class="d d2" pathLength="1" d="M150 74Q151.2 52.0 156 34M156 34q-10.0 0 -20 6M156 34q-7.0 7 -14 13M156 34q10.0 -1 20 5M156 34q7.5 7 15 13M156 34q-2.5 -15 -5 -9M156 34q4.0 -14 8 -8M176 74Q175.2 57.5 172 44M172 44q-10.0 0 -20 6M172 44q-7.0 7 -14 13M172 44q10.0 -1 20 5M172 44q7.5 7 15 13M172 44q-2.5 -15 -5 -9M172 44q4.0 -14 8 -8M680 74Q678.8 53.099999999999994 674 36M674 36q-10.0 0 -20 6M674 36q-7.0 7 -14 13M674 36q10.0 -1 20 5M674 36q7.5 7 15 13M674 36q-2.5 -15 -5 -9M674 36q4.0 -14 8 -8M708 74Q709.0 58.599999999999994 713 46M713 46q-10.0 0 -20 6M713 46q-7.0 7 -14 13M713 46q10.0 -1 20 5M713 46q7.5 7 15 13M713 46q-2.5 -15 -5 -9M713 46q4.0 -14 8 -8"/>
+<path class="d d2" pathLength="1" d="M596 74A24 24 0 0 1 644 74" stroke="#f2c48d" stroke-opacity=".55"/>
+<path class="d d2" pathLength="1" d="M110 84q7 -4 14 0t14 0M156 84q7 -4 14 0t14 0M202 84q7 -4 14 0t14 0M248 84q7 -4 14 0t14 0M294 84q7 -4 14 0t14 0M340 84q7 -4 14 0t14 0M386 84q7 -4 14 0t14 0M432 84q7 -4 14 0t14 0M478 84q7 -4 14 0t14 0M524 84q7 -4 14 0t14 0M570 84q7 -4 14 0t14 0M616 84q7 -4 14 0t14 0M662 84q7 -4 14 0t14 0M708 84q7 -4 14 0t14 0M754 84q7 -4 14 0t14 0" stroke-opacity="0.25"/>
+</g>
+<rect class="win" x="256.2" y="60.3" width="3" height="3" fill="#f2c48d" style="animation-delay:3.2s"/><rect class="win" x="257.4" y="58.7" width="3" height="3" fill="#f2c48d" style="animation-delay:3.9s"/><rect class="win" x="292.3" y="47.3" width="3" height="3" fill="#f2c48d" style="animation-delay:2.8s"/><rect class="win" x="293.9" y="56.6" width="3" height="3" fill="#f2c48d" style="animation-delay:4.1s"/><rect class="win" x="321.6" y="58.8" width="3" height="3" fill="#f2c48d" style="animation-delay:4.9s"/><rect class="win" x="317.9" y="54.6" width="3" height="3" fill="#f2c48d" style="animation-delay:4.6s"/><rect class="win" x="340.3" y="34.7" width="3" height="3" fill="#f2c48d" style="animation-delay:0.7s"/><rect class="win" x="344.6" y="59.1" width="3" height="3" fill="#f2c48d" style="animation-delay:1.8s"/><rect class="win" x="388.9" y="59.2" width="3" height="3" fill="#f2c48d" style="animation-delay:1.2s"/><rect class="win" x="377.9" y="52.2" width="3" height="3" fill="#f2c48d" style="animation-delay:3.3s"/><rect class="win" x="413.6" y="24.6" width="3" height="3" fill="#f2c48d" style="animation-delay:3.5s"/><rect class="win" x="406.3" y="41.8" width="3" height="3" fill="#f2c48d" style="animation-delay:2.7s"/><rect class="win" x="434.2" y="54.8" width="3" height="3" fill="#f2c48d" style="animation-delay:2.8s"/><rect class="win" x="436.7" y="57.2" width="3" height="3" fill="#f2c48d" style="animation-delay:0.7s"/><rect class="win" x="475.2" y="50.9" width="3" height="3" fill="#f2c48d" style="animation-delay:4.0s"/><rect class="win" x="471.4" y="51.7" width="3" height="3" fill="#f2c48d" style="animation-delay:1.4s"/><rect class="win" x="507.4" y="52.8" width="3" height="3" fill="#f2c48d" style="animation-delay:3.0s"/><rect class="win" x="502.7" y="38.5" width="3" height="3" fill="#f2c48d" style="animation-delay:2.7s"/><rect class="win" x="532.6" y="56.4" width="3" height="3" fill="#f2c48d" style="animation-delay:2.2s"/><rect class="win" x="534.0" y="61.3" width="3" height="3" fill="#f2c48d" style="animation-delay:1.5s"/><rect class="win" x="568.6" y="46.1" width="3" height="3" fill="#f2c48d" style="animation-delay:2.7s"/><rect class="win" x="566.6" y="57.5" width="3" height="3" fill="#f2c48d" style="animation-delay:3.0s"/><rect class="win" x="586.2" y="61.9" width="3" height="3" fill="#f2c48d" style="animation-delay:2.8s"/><rect class="win" x="591.2" y="61.8" width="3" height="3" fill="#f2c48d" style="animation-delay:3.5s"/>
+<defs><linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#f2c48d" stop-opacity=".55"/><stop offset="1" stop-color="#f2c48d" stop-opacity="0"/></linearGradient></defs>
+<g mask="url(#m)"><g class="car"><g transform="translate(0 74)">
+<path d="M45 -8.5L78 -14V-2.5Z" fill="url(#beam)"/>
+<g class="body">
+<path d="M0 -5V-9Q0 -11 4 -11L13 -12L19 -17H29L35 -12L40 -11.5Q44.5 -11 44.5 -8V-5H38.2A4.2 4.2 0 0 0 29.8 -5H14.2A4.2 4.2 0 0 0 5.8 -5Z" fill="#0d1117" stroke="#f2c48d" stroke-opacity=".85" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M20 -15.6H28.2L32.6 -12H16.4Z" fill="#f2c48d" fill-opacity=".18" stroke="#f2c48d" stroke-opacity=".6" stroke-width=".9" stroke-linejoin="round"/>
+<circle cx="43.2" cy="-8.6" r="1.3" fill="#f2c48d"/>
+<rect x=".6" y="-9.6" width="1.6" height="2.2" rx=".5" fill="#ff6b81"/>
+</g>
+<g fill="#0d1117" stroke="#f2c48d" stroke-opacity=".85" stroke-width="1.2">
+<circle cx="10" cy="-3.6" r="3.3"/><circle cx="34" cy="-3.6" r="3.3"/></g>
+<path class="spokes" d="M7.6 -3.6H12.4M10 -6V-1.2" stroke="#f2c48d" stroke-opacity=".7" stroke-width=".8"/>
+<path class="spokes" d="M31.6 -3.6H36.4M34 -6V-1.2" stroke="#f2c48d" stroke-opacity=".7" stroke-width=".8"/>
+</g></g></g>
+</svg>

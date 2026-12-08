@@ -11,12 +11,16 @@ from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 
 ASSETS = Path(__file__).resolve().parent.parent / "assets"
-FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"
 SIZE, LINE_GAP, DUR = 90, 78, 12
 THEMES = {
-    "dark": {"name": "#f2c48d", "label": "#8b949e", "pin": "#39d353"},
-    "light": {"name": "#a3622a", "label": "#59636e", "pin": "#1a7f37"},
+    # outer/inner: a wide soft halo plus a tight bright edge around the letters
+    "dark": {"name": "#f2c48d", "outer": "#ff9f4a", "outer_op": 0.55, "inner": "#ffd59e", "inner_op": 0.55,
+             "wide": 10, "tight": 2.4, "spark": "#ffe3b8"},
+    "light": {"name": "#a3622a", "outer": "#f6b26b", "outer_op": 0.28, "inner": "#fbd9ae", "inner_op": 0.0,
+              "wide": 9, "tight": 2.0, "spark": "#d08a3a"},
 }
+# (x, y, radius, animation delay in seconds)
+SPARKLES = [(300, 50, 8, 0.0), (324, 74, 4, 1.3), (398, 110, 6, 2.4), (352, 212, 4, 0.8)]
 
 
 def load_font(path):
@@ -51,19 +55,53 @@ def line(font, word, baseline, begin_frac, clip_id):
 <g clip-path="url(#{clip_id})"><g transform="translate(0 {baseline}) scale({scale:.5f} {-scale:.5f})">{paths}</g></g>"""
 
 
+def sparkle(x, y, r, delay, color):
+    """A four-point star that twinkles in and out."""
+    k = r * 0.12
+    d = (f"M{x} {y - r}C{x + k} {y - k} {x + k} {y - k} {x + r} {y}"
+         f"C{x + k} {y + k} {x + k} {y + k} {x} {y + r}"
+         f"C{x - k} {y + k} {x - k} {y + k} {x - r} {y}"
+         f"C{x - k} {y - k} {x - k} {y - k} {x} {y - r}Z")
+    return f'<path class="spark" d="{d}" fill="{color}" style="animation-delay:{delay}s;transform-origin:{x}px {y}px"/>'
+
+
+def glow_defs(t):
+    return f"""<style>
+@keyframes spark{{0%,100%{{opacity:0;transform:scale(.3) rotate(0deg)}}40%,60%{{opacity:1;transform:scale(1) rotate(45deg)}}}}
+.spark{{transform-box:view-box;animation:spark 4.5s ease-in-out infinite both}}
+@media (prefers-reduced-motion:reduce){{.spark{{animation:none;opacity:.9}}}}
+</style>
+<defs>
+<filter id="nameGlow" filterUnits="userSpaceOnUse" x="-80" y="-120" width="600" height="420" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="{t['wide']}" result="wide">
+<animate attributeName="stdDeviation" values="{t['wide']};{t['wide'] * 1.5};{t['wide']}" dur="6s" repeatCount="indefinite"/></feGaussianBlur>
+<feFlood flood-color="{t['outer']}" flood-opacity="{t['outer_op']}"/><feComposite in2="wide" operator="in" result="outer"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="{t['tight']}" result="tight"/>
+<feFlood flood-color="{t['inner']}" flood-opacity="{t['inner_op']}"/><feComposite in2="tight" operator="in" result="inner"/>
+<feMerge><feMergeNode in="outer"/><feMergeNode in="inner"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="sparkGlow" x="-100%" y="-100%" width="300%" height="300%">
+<feGaussianBlur stdDeviation="2.2" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>"""
+
+
 def name_svg(font, theme):
     t = THEMES[theme]
-    width, height = 420, 226
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Bryan Fernandez, Miami, Florida">
-<g fill="none" stroke="{t['pin']}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(2 1) scale(0.6)"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g>
-<text x="22" y="12.5" font-family="{FONT}" font-size="11" font-weight="600" letter-spacing="2.2" fill="{t['label']}">MIAMI, FL</text>
-<g transform="translate(6 40) rotate(-3)" fill="{t['name']}">
+    # The view starts at y=8 so the name block's middle lines up with the 305 grid beside it.
+    width, height, top = 420, 214, 8
+    sparks = "".join(sparkle(x, y, r, d, t["spark"]) for x, y, r, d in SPARKLES)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 {top} {width} {height}" role="img" aria-label="Bryan Fernandez">
+{glow_defs(t)}
+<g transform="translate(6 40) rotate(-3)" fill="{t['name']}" filter="url(#nameGlow)">
 {line(font, "Bryan", 72, 0.0, "write1")}
 {line(font, "Fernandez", 72 + LINE_GAP, 0.0625, "write2")}
 <path d="M50 178 L290 178" stroke="{t['name']}" stroke-opacity=".45" stroke-width="2" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0">
 <animate attributeName="stroke-dashoffset" dur="{DUR}s" repeatCount="indefinite" values="1;1;0;0;1" keyTimes="0;0.125;0.2;0.95;1"/>
 </path>
 </g>
+<g filter="url(#sparkGlow)">{sparks}</g>
 </svg>
 """
 

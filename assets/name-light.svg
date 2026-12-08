@@ -1,7 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="226" viewBox="0 0 420 226" role="img" aria-label="Bryan Fernandez, Miami, Florida">
-<g fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(2 1) scale(0.6)"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g>
-<text x="22" y="12.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2.2" fill="#59636e">MIAMI, FL</text>
-<g transform="translate(6 40) rotate(-3)" fill="#a3622a">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="214" viewBox="0 8 420 214" role="img" aria-label="Bryan Fernandez">
+<style>
+@keyframes spark{0%,100%{opacity:0;transform:scale(.3) rotate(0deg)}40%,60%{opacity:1;transform:scale(1) rotate(45deg)}}
+.spark{transform-box:view-box;animation:spark 4.5s ease-in-out infinite both}
+@media (prefers-reduced-motion:reduce){.spark{animation:none;opacity:.9}}
+</style>
+<defs>
+<filter id="nameGlow" filterUnits="userSpaceOnUse" x="-80" y="-120" width="600" height="420" color-interpolation-filters="sRGB">
+<feGaussianBlur in="SourceAlpha" stdDeviation="9" result="wide">
+<animate attributeName="stdDeviation" values="9;13.5;9" dur="6s" repeatCount="indefinite"/></feGaussianBlur>
+<feFlood flood-color="#f6b26b" flood-opacity="0.28"/><feComposite in2="wide" operator="in" result="outer"/>
+<feGaussianBlur in="SourceAlpha" stdDeviation="2.0" result="tight"/>
+<feFlood flood-color="#fbd9ae" flood-opacity="0.0"/><feComposite in2="tight" operator="in" result="inner"/>
+<feMerge><feMergeNode in="outer"/><feMergeNode in="inner"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="sparkGlow" x="-100%" y="-100%" width="300%" height="300%">
+<feGaussianBlur stdDeviation="2.2" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<g transform="translate(6 40) rotate(-3)" fill="#a3622a" filter="url(#nameGlow)">
 <clipPath id="write1"><rect x="-12" y="-38" height="160" width="216">
 <animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;216;216;0" keyTimes="0;0.0000;0.1100;0.95;1" calcMode="spline" keySplines="0 0 1 1;.45 .05 .35 1;0 0 1 1;.4 0 1 1"/>
 </rect></clipPath>
@@ -14,4 +31,5 @@
 <animate attributeName="stroke-dashoffset" dur="12s" repeatCount="indefinite" values="1;1;0;0;1" keyTimes="0;0.125;0.2;0.95;1"/>
 </path>
 </g>
+<g filter="url(#sparkGlow)"><path class="spark" d="M300 42C300.96 49.04 300.96 49.04 308 50C300.96 50.96 300.96 50.96 300 58C299.04 50.96 299.04 50.96 292 50C299.04 49.04 299.04 49.04 300 42Z" fill="#d08a3a" style="animation-delay:0.0s;transform-origin:300px 50px"/><path class="spark" d="M324 70C324.48 73.52 324.48 73.52 328 74C324.48 74.48 324.48 74.48 324 78C323.52 74.48 323.52 74.48 320 74C323.52 73.52 323.52 73.52 324 70Z" fill="#d08a3a" style="animation-delay:1.3s;transform-origin:324px 74px"/><path class="spark" d="M398 104C398.72 109.28 398.72 109.28 404 110C398.72 110.72 398.72 110.72 398 116C397.28 110.72 397.28 110.72 392 110C397.28 109.28 397.28 109.28 398 104Z" fill="#d08a3a" style="animation-delay:2.4s;transform-origin:398px 110px"/><path class="spark" d="M352 208C352.48 211.52 352.48 211.52 356 212C352.48 212.48 352.48 212.48 352 216C351.52 212.48 351.52 212.48 348 212C351.52 211.52 351.52 211.52 352 208Z" fill="#d08a3a" style="animation-delay:0.8s;transform-origin:352px 212px"/></g>
 </svg>

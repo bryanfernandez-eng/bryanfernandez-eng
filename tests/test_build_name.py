@@ -31,5 +31,14 @@ def test_name_svg_is_valid_with_two_animated_lines(font):
         root = ET.fromstring(svg)
         ns = "{http://www.w3.org/2000/svg}"
         assert len(root.findall(f".//{ns}clipPath")) == 2
-        assert len(root.findall(f".//{ns}animate")) == 3
+        # two handwriting reveals, the underline draw and the glow's breathing
+        assert len(root.findall(f".//{ns}animate")) == 4
         assert build_name.THEMES[theme]["name"] in svg
+
+
+def test_name_svg_glows_and_sparkles_without_location_label(font):
+    import build_name
+    svg = build_name.name_svg(font, "dark")
+    assert 'filter="url(#nameGlow)"' in svg
+    assert svg.count('class="spark"') == len(build_name.SPARKLES)
+    assert "MIAMI" not in svg and "<text" not in svg

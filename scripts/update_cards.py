@@ -21,12 +21,14 @@ THEMES = {
         "border": "#30363d", "dim": ["#161b22", "#161b22", "#161b22", "#0e4429"],
         "lit": "#39d353", "greens": ["#39d353", "#2ea043", "#238636", "#196c2e", "#105a24"],
         "primary_bg": "#f2c48d", "primary_text": "#0d1117",
+        "lang_tiles": ["#4ae168", "#26a641", "#116329", "#30363d"], "lang_empty": "#161b22",
     },
     "light": {
         "text": "#1f2328", "muted": "#59636e", "subtle": "#1f2328", "panel": "#f6f8fa",
         "border": "#d1d9e0", "dim": ["#ebedf0", "#ebedf0", "#ebedf0", "#cdeed5"],
         "lit": "#2da44e", "greens": ["#1a7f37", "#2da44e", "#4ac26b", "#6fdd8b", "#9be9a8"],
         "primary_bg": "#a3622a", "primary_text": "#ffffff",
+        "lang_tiles": ["#116329", "#2da44e", "#8ddb9f", "#d0d7de"], "lang_empty": "#ebedf0",
     },
 }
 
@@ -178,42 +180,62 @@ def stats_svg(theme, stats):
 """
 
 
-def legend_item_width(name, pct):
-    return 15 + text_width(f"{name} {pct:g}%")
+LANG_TILES, LANG_TILE, LANG_GAP, LANG_TOP = 40, 16, 4, 3
 
 
-def legend_positions(languages, left, span):
-    """Spread legend items so the gaps between them are equal and the last ends at the bar's end."""
-    widths = [legend_item_width(n, p) for n, p in languages]
-    gap = (span - sum(widths)) / (len(widths) - 1) if len(widths) > 1 else 0
-    out, x = [], left
-    for (name, pct), w in zip(languages, widths):
-        out.append((name, pct, x))
-        x += w + gap
-    return out
+def language_rows(languages, top=LANG_TOP):
+    """The top languages plus an "Other" row for the rest, as [(name, percent)]."""
+    shown = list(languages[:top])
+    other = round(100 - sum(p for _, p in shown), 1)
+    return shown + [("Other", other)] if shown and other > 0 else shown
+
+
+def tile_counts(percents, total):
+    """Split `total` tiles by percentage, rounding by largest remainder so they add up exactly."""
+    if not percents:
+        return []
+    raw = [p * total / sum(percents) for p in percents]
+    counts = [int(r) for r in raw]
+    by_remainder = sorted(range(len(raw)), key=lambda i: raw[i] - counts[i], reverse=True)
+    for i in by_remainder[:total - sum(counts)]:
+        counts[i] += 1
+    return counts
 
 
 def languages_svg(theme, languages):
+    """A row of tiles (one per 2.5%) like the 305 grid, with stat-style figures underneath."""
     t = THEMES[theme]
-    width, height, bar_w = 830, 116, 782
-    parts, x = [], 24
-    total = sum(p for _, p in languages) or 1
-    for i, (name, pct) in enumerate(languages):
-        w = bar_w * pct / total - (3 if i < len(languages) - 1 else 0)
-        parts.append(f'<rect x="{x:.1f}" y="46" width="{max(w, 2):.1f}" height="10" rx="3" fill="{t["greens"][i]}"/>')
-        x += w + 3
-    for i, (name, pct, lx) in enumerate(legend_positions(languages, 24, bar_w)):
-        parts.append(
-            f'<circle cx="{lx + 4:.1f}" cy="84" r="4" fill="{t["greens"][i]}"/>'
-            f'<text x="{lx + 15:.1f}" y="88.5" font-size="13" fill="{t["subtle"]}">{escape(name)} '
-            f'<tspan fill="{t["muted"]}">{pct:g}%</tspan></text>'
-        )
-    body = "\n".join(parts)
-    summary = ", ".join(f"{n} {p:g}%" for n, p in languages)
+    rows = language_rows(languages)
+    step = LANG_TILE + LANG_GAP
+    width, height = LANG_TILES * step - LANG_GAP, 112
+    empty = "".join(f'<rect x="{i * step}" y="30" width="{LANG_TILE}" height="{LANG_TILE}" rx="4" fill="{t["lang_empty"]}"/>'
+                    for i in range(LANG_TILES))
+    tiles, i = [], 0
+    for k, count in enumerate(tile_counts([p for _, p in rows], LANG_TILES)):
+        for _ in range(count):
+            tiles.append(f'<rect class="c" x="{i * step}" y="30" width="{LANG_TILE}" height="{LANG_TILE}" rx="4" '
+                         f'fill="{t["lang_tiles"][k]}" style="animation-delay:{.25 + i * .035:.3f}s"/>')
+            i += 1
+    legend = []
+    col = width / max(len(rows), 1)
+    for k, (name, pct) in enumerate(rows):
+        x = round(k * col, 1)
+        legend.append(
+            f'<text x="{x}" y="86" font-size="22" font-weight="700" fill="{t["text"]}">{pct:g}%</text>'
+            f'<rect x="{x}" y="96" width="9" height="9" rx="2.5" fill="{t["lang_tiles"][k]}"/>'
+            f'<text x="{x + 15}" y="104.5" font-size="10.5" font-weight="600" letter-spacing="1.7" '
+            f'fill="{t["muted"]}">{escape(name.upper())}</text>')
+    summary = ", ".join(f"{n} {p:g}%" for n, p in rows)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" font-family="{FONT}" role="img" aria-label="Most used languages: {escape(summary)}">
-<rect width="{width}" height="{height}" rx="12" fill="{t['panel']}"/>
-<text x="24" y="30" font-size="11" font-weight="600" letter-spacing="2.2" fill="{t['muted']}">MOST USED LANGUAGES</text>
-{body}
+<style>
+@keyframes pop{{0%{{opacity:0;transform:scale(.4)}}70%{{opacity:1;transform:scale(1.12)}}100%{{opacity:1;transform:scale(1)}}}}
+.c{{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .45s ease-out forwards}}
+@media (prefers-reduced-motion:reduce){{.c{{animation:none;opacity:1}}}}
+</style>
+<text x="0" y="13" font-size="11" font-weight="600" letter-spacing="2.2" fill="{t['muted']}">MOST USED LANGUAGES</text>
+{empty}
+{chr(10).join(tiles)}
+{chr(10).join(legend)}
 </svg>
 """
 

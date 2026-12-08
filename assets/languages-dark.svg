@@ -1,14 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="830" height="116" viewBox="0 0 830 116" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img" aria-label="Most used languages: JavaScript 57.4%, Python 25.8%, TypeScript 11.1%, CSS 3%, HTML 1.6%">
-<rect width="830" height="116" rx="12" fill="#141a22"/>
-<text x="24" y="30" font-size="11" font-weight="600" letter-spacing="2.2" fill="#8b949e">MOST USED LANGUAGES</text>
-<rect x="24.0" y="46" width="450.9" height="10" rx="3" fill="#39d353"/>
-<rect x="477.9" y="46" width="201.0" height="10" rx="3" fill="#2ea043"/>
-<rect x="681.9" y="46" width="84.8" height="10" rx="3" fill="#238636"/>
-<rect x="769.6" y="46" width="20.7" height="10" rx="3" fill="#196c2e"/>
-<rect x="793.3" y="46" width="12.7" height="10" rx="3" fill="#105a24"/>
-<circle cx="28.0" cy="84" r="4" fill="#39d353"/><text x="39.0" y="88.5" font-size="13" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">57.4%</tspan></text>
-<circle cx="225.4" cy="84" r="4" fill="#2ea043"/><text x="236.4" y="88.5" font-size="13" fill="#c9d1d9">Python <tspan fill="#8b949e">25.8%</tspan></text>
-<circle cx="396.4" cy="84" r="4" fill="#238636"/><text x="407.4" y="88.5" font-size="13" fill="#c9d1d9">TypeScript <tspan fill="#8b949e">11.1%</tspan></text>
-<circle cx="593.7" cy="84" r="4" fill="#196c2e"/><text x="604.7" y="88.5" font-size="13" fill="#c9d1d9">CSS <tspan fill="#8b949e">3%</tspan></text>
-<circle cx="728.6" cy="84" r="4" fill="#105a24"/><text x="739.6" y="88.5" font-size="13" fill="#c9d1d9">HTML <tspan fill="#8b949e">1.6%</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="796" height="112" viewBox="0 0 796 112" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img" aria-label="Most used languages: JavaScript 57.4%, Python 25.8%, TypeScript 11.1%, Other 5.7%">
+<style>
+@keyframes pop{0%{opacity:0;transform:scale(.4)}70%{opacity:1;transform:scale(1.12)}100%{opacity:1;transform:scale(1)}}
+.c{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .45s ease-out forwards}
+@media (prefers-reduced-motion:reduce){.c{animation:none;opacity:1}}
+</style>
+<text x="0" y="13" font-size="11" font-weight="600" letter-spacing="2.2" fill="#8b949e">MOST USED LANGUAGES</text>
+<rect x="0" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="20" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="40" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="60" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="80" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="100" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="120" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="140" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="160" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="180" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="200" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="220" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="240" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="260" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="280" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="300" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="320" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="340" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="360" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="380" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="400" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="420" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="440" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="460" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="480" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="500" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="520" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="540" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="560" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="580" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="600" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="620" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="640" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="660" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="680" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="700" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="720" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="740" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="760" y="30" width="16" height="16" rx="4" fill="#161b22"/><rect x="780" y="30" width="16" height="16" rx="4" fill="#161b22"/>
+<rect class="c" x="0" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.250s"/>
+<rect class="c" x="20" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.285s"/>
+<rect class="c" x="40" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.320s"/>
+<rect class="c" x="60" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.355s"/>
+<rect class="c" x="80" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.390s"/>
+<rect class="c" x="100" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.425s"/>
+<rect class="c" x="120" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.460s"/>
+<rect class="c" x="140" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.495s"/>
+<rect class="c" x="160" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.530s"/>
+<rect class="c" x="180" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.565s"/>
+<rect class="c" x="200" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.600s"/>
+<rect class="c" x="220" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.635s"/>
+<rect class="c" x="240" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.670s"/>
+<rect class="c" x="260" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.705s"/>
+<rect class="c" x="280" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.740s"/>
+<rect class="c" x="300" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.775s"/>
+<rect class="c" x="320" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.810s"/>
+<rect class="c" x="340" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.845s"/>
+<rect class="c" x="360" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.880s"/>
+<rect class="c" x="380" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.915s"/>
+<rect class="c" x="400" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.950s"/>
+<rect class="c" x="420" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:0.985s"/>
+<rect class="c" x="440" y="30" width="16" height="16" rx="4" fill="#4ae168" style="animation-delay:1.020s"/>
+<rect class="c" x="460" y="30" width="16" height="16" rx="4" fill="#26a641" style="animation-delay:1.055s"/>
+<rect class="c" x="480" y="30" width="16" height="16" rx="4" fill="#26a641" style="animation-delay:1.090s"/>
+<rect class="c" x="500" y="30" width="16" height="16" rx="4" fill="#26a641" style="animation-delay:1.125s"/>
+<rect class="c" x="520" y="30" width="16" height="16" rx="4" fill="#26a641" style="animation-delay:1.160s"/>
+<rect class="c" x="540" y="30" width="16" height="16" rx="4" fill="#26a641" style="animation-delay:1.195s"/>
+<rect class="c" x="560" y="30" width="16" height="16" rx="4" fill="#26a641" style="animation-delay:1.230s"/>
+<rect class="c" x="580" y="30" width="16" height="16" rx="4" fill="#26a641" style="animation-delay:1.265s"/>
+<rect class="c" x="600" y="30" width="16" height="16" rx="4" fill="#26a641" style="animation-delay:1.300s"/>
+<rect class="c" x="620" y="30" width="16" height="16" rx="4" fill="#26a641" style="animation-delay:1.335s"/>
+<rect class="c" x="640" y="30" width="16" height="16" rx="4" fill="#26a641" style="animation-delay:1.370s"/>
+<rect class="c" x="660" y="30" width="16" height="16" rx="4" fill="#116329" style="animation-delay:1.405s"/>
+<rect class="c" x="680" y="30" width="16" height="16" rx="4" fill="#116329" style="animation-delay:1.440s"/>
+<rect class="c" x="700" y="30" width="16" height="16" rx="4" fill="#116329" style="animation-delay:1.475s"/>
+<rect class="c" x="720" y="30" width="16" height="16" rx="4" fill="#116329" style="animation-delay:1.510s"/>
+<rect class="c" x="740" y="30" width="16" height="16" rx="4" fill="#116329" style="animation-delay:1.545s"/>
+<rect class="c" x="760" y="30" width="16" height="16" rx="4" fill="#30363d" style="animation-delay:1.580s"/>
+<rect class="c" x="780" y="30" width="16" height="16" rx="4" fill="#30363d" style="animation-delay:1.615s"/>
+<text x="0.0" y="86" font-size="22" font-weight="700" fill="#f0f6fc">57.4%</text><rect x="0.0" y="96" width="9" height="9" rx="2.5" fill="#4ae168"/><text x="15.0" y="104.5" font-size="10.5" font-weight="600" letter-spacing="1.7" fill="#8b949e">JAVASCRIPT</text>
+<text x="199.0" y="86" font-size="22" font-weight="700" fill="#f0f6fc">25.8%</text><rect x="199.0" y="96" width="9" height="9" rx="2.5" fill="#26a641"/><text x="214.0" y="104.5" font-size="10.5" font-weight="600" letter-spacing="1.7" fill="#8b949e">PYTHON</text>
+<text x="398.0" y="86" font-size="22" font-weight="700" fill="#f0f6fc">11.1%</text><rect x="398.0" y="96" width="9" height="9" rx="2.5" fill="#116329"/><text x="413.0" y="104.5" font-size="10.5" font-weight="600" letter-spacing="1.7" fill="#8b949e">TYPESCRIPT</text>
+<text x="597.0" y="86" font-size="22" font-weight="700" fill="#f0f6fc">5.7%</text><rect x="597.0" y="96" width="9" height="9" rx="2.5" fill="#30363d"/><text x="612.0" y="104.5" font-size="10.5" font-weight="600" letter-spacing="1.7" fill="#8b949e">OTHER</text>
 </svg>

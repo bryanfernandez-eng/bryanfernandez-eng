@@ -172,11 +172,21 @@ def test_bold_labels_get_extra_room():
     assert uc.text_width("Résumé", bold=True) > uc.text_width("Résumé")
 
 
-def test_legend_gaps_are_equal_and_fill_the_bar():
-    langs = [("JavaScript", 58.1), ("Python", 24.9), ("CSS", 3.0)]
-    pos = uc.legend_positions(langs, 24, 782)
-    ends = [x + uc.legend_item_width(n, p) for n, p, x in pos]
-    gaps = [pos[i + 1][2] - ends[i] for i in range(len(pos) - 1)]
-    assert abs(gaps[0] - gaps[1]) < 1e-6
-    assert abs(ends[-1] - (24 + 782)) < 1e-6
-    assert uc.legend_positions([("Go", 100.0)], 24, 782) == [("Go", 100.0, 24)]
+def test_language_rows_fold_the_rest_into_other():
+    langs = [("JavaScript", 57.4), ("Python", 25.8), ("TypeScript", 11.1), ("CSS", 3.0), ("HTML", 1.6)]
+    assert uc.language_rows(langs) == [("JavaScript", 57.4), ("Python", 25.8), ("TypeScript", 11.1), ("Other", 5.7)]
+    assert uc.language_rows([("Go", 100.0)]) == [("Go", 100.0)]
+    assert uc.language_rows([]) == []
+
+
+def test_tile_counts_add_up_exactly():
+    counts = uc.tile_counts([57.4, 25.8, 11.1, 5.7], 40)
+    assert sum(counts) == 40
+    assert counts == [23, 10, 5, 2] or counts == [23, 10, 4, 3]
+    assert uc.tile_counts([], 40) == []
+
+
+def test_languages_svg_has_one_tile_per_slot():
+    svg = uc.languages_svg("dark", [("JavaScript", 60.0), ("Python", 40.0)])
+    ET.fromstring(svg)
+    assert svg.count('class="c"') == uc.LANG_TILES
